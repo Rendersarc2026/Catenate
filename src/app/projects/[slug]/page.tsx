@@ -63,7 +63,7 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
       <main className="pt-nav bg-white text-ink">
         {/*
          * Editorial case-study column: the imagery runs the full column width
-         * while the writing sits in its right half, so the page reads as one
+         * while the writing sits in its left half, so the page reads as one
          * measure rather than as a centred block of text.
          */}
         <article className="content-pad pt-[clamp(36px,5vw,72px)] pb-[clamp(64px,8vw,120px)]">
@@ -131,7 +131,7 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
             ) : null}
 
             {project.story?.length ? (
-              <Reveal className="mt-[clamp(40px,5.5vw,88px)] flex flex-col gap-[1.15em] md:col-start-2">
+              <Reveal className="mt-[clamp(40px,5.5vw,88px)] flex flex-col gap-[1.15em] md:col-start-1">
                 {project.story.map((paragraph) => (
                   <p
                     key={paragraph.slice(0, 40)}
@@ -146,7 +146,7 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
             {project.stats?.length ? (
               <Reveal
                 stagger
-                className="mt-[clamp(40px,5vw,72px)] grid grid-cols-3 gap-8 border-t border-ink/10 pt-9 md:col-start-2"
+                className="mt-[clamp(40px,5vw,72px)] grid grid-cols-3 gap-8 border-t border-ink/10 pt-9 md:col-start-1"
               >
                 {project.stats.map((stat) => (
                   <div key={stat.label} className="flex flex-col">
@@ -181,7 +181,7 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
             ) : null}
 
             {specs.length ? (
-              <Reveal className="mt-[clamp(40px,5.5vw,88px)] flex flex-col gap-6 border-t border-ink/10 pt-9 md:col-start-2">
+              <Reveal className="mt-[clamp(40px,5.5vw,88px)] flex flex-col gap-6 border-t border-ink/10 pt-9 md:col-start-1">
                 {specs.map((spec) => (
                   <div key={spec.label} className="flex flex-col gap-1">
                     <span className="text-[11px] tracking-[0.06em] text-grey">
@@ -195,7 +195,7 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
               </Reveal>
             ) : null}
 
-            <Reveal className="mt-[clamp(40px,5.5vw,80px)] md:col-start-2">
+            <Reveal className="mt-[clamp(40px,5.5vw,80px)] md:col-start-1">
               <ArrowButton href="/#contact" variant="brand" size="pill">
                 Request specification pack
               </ArrowButton>
