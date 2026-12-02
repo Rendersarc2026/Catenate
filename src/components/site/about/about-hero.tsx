@@ -4,7 +4,7 @@ import { Reveal } from "@/components/site/reveal";
 
 // A stat leads with either a figure or an icon; the label sits beneath it.
 const STATS = [
-  { value: "150+", label: "Employees" },
+  { value: "40+", label: "Employees" },
   {
     label: "One Mission",
     icon: (

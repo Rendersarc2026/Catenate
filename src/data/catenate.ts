@@ -306,7 +306,7 @@ export const industries: Industry[] = [
     name: "Lubricants and chemical manufacturing",
     slug: "lubricants-chemical",
     challenge: "Carton sealing that holds under heavy, oily fill weights.",
-    systems: ["TECHNOMELT hot melt adhesives", "Carton sealing"],
+    systems: ["Lubricants", "Zinc sprays", "Carton sealing"],
     reference: "Middle East Lubricant Co. LLC · TotalEnergies · Gulf Oil Middle East",
   },
   {
